@@ -344,6 +344,15 @@
   "india": true,
   "checkedAt": "2026-11-24T06:22:18.778Z"
  },
+ "astrobase": {
+  "key": "astrobase",
+  "company": "Astrobase",
+  "domain": "astrobase.in",
+  "board": null,
+  "careersUrl": "https://www.astrobase.in/careers",
+  "india": true,
+  "checkedAt": "2026-11-30T03:37:59.385Z"
+ },
  "astrome": {
   "key": "astrome",
   "company": "Astrome Technologies",
@@ -467,7 +476,7 @@
   "board": null,
   "careersUrl": "https://barm.in/careers",
   "india": true,
-  "checkedAt": "2026-11-23T02:58:16.452Z"
+  "checkedAt": "2026-11-30T03:38:15.350Z"
  },
  "batterysmart": {
   "key": "batterysmart",
@@ -577,7 +586,7 @@
   "board": null,
   "careersUrl": "https://www.ga.com/ga-asi-and-3rditech-announce-joint-strategic-partnership-for-cutting-edge-semiconductor-technologies",
   "india": true,
-  "checkedAt": "2026-11-23T02:58:01.212Z"
+  "checkedAt": "2026-11-30T03:37:59.386Z"
  },
  "bhel": {
   "key": "bhel",
@@ -753,15 +762,6 @@
   "careersUrl": "https://www.braid.com/careers",
   "india": true,
   "checkedAt": "2026-11-26T04:17:10.777Z"
- },
- "brickcircle": {
-  "key": "brickcircle",
-  "company": "BrickCircle",
-  "domain": "brickcircle.com",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-11-24T06:24:22.405Z"
  },
  "brilliancecosmocare": {
   "key": "brilliancecosmocare",
@@ -959,7 +959,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-11-23T02:58:01.212Z"
+  "checkedAt": "2026-11-30T03:37:59.386Z"
  },
  "cent": {
   "key": "cent",
@@ -1490,7 +1490,7 @@
   "board": null,
   "careersUrl": "https://www.dhruvaspace.com/careers",
   "india": true,
-  "checkedAt": "2026-11-23T02:58:01.212Z"
+  "checkedAt": "2026-11-30T03:37:59.386Z"
  },
  "dialflo": {
   "key": "dialflo",
@@ -2022,7 +2022,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-23T02:58:19.061Z",
+  "checkedAt": "2026-11-30T03:38:24.229Z",
   "note": "no site found (36 candidates)"
  },
  "gramiyaa": {
@@ -2576,7 +2576,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-23T02:58:01.212Z"
+  "checkedAt": "2026-11-30T03:37:59.386Z"
  },
  "karta": {
   "key": "karta",
@@ -3099,7 +3099,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-23T02:58:27.939Z"
+  "checkedAt": "2026-11-30T03:38:26.563Z"
  },
  "mochatrade": {
   "key": "mochatrade",
@@ -3236,6 +3236,20 @@
   "careersUrl": null,
   "india": null,
   "checkedAt": "2026-11-24T06:22:42.505Z"
+ },
+ "navitas": {
+  "key": "navitas",
+  "company": "Navitas",
+  "domain": "navitas.com",
+  "board": {
+   "provider": "other",
+   "slug": "bamboohr:navitasgsm",
+   "url": "https://navitasgsm.bamboohr.com/careers"
+  },
+  "careersUrl": "https://www.navitas.com/about/careers/",
+  "india": true,
+  "checkedAt": "2026-11-30T03:38:10.204Z",
+  "via": "site"
  },
  "neogeo": {
   "key": "neogeo",
@@ -3940,6 +3954,15 @@
   "india": true,
   "checkedAt": "2026-11-26T04:19:16.669Z"
  },
+ "regencyhospital": {
+  "key": "regencyhospital",
+  "company": "Regency Hospital",
+  "domain": "regencyhospital.com",
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-11-30T03:38:25.198Z"
+ },
  "replyall": {
   "key": "replyall",
   "company": "ReplyAll",
@@ -4249,7 +4272,7 @@
   "board": null,
   "careersUrl": "https://shyammetalics.com/careers",
   "india": false,
-  "checkedAt": "2026-11-23T02:58:14.005Z"
+  "checkedAt": "2026-11-30T03:38:13.730Z"
  },
  "sima": {
   "key": "sima",
@@ -4561,7 +4584,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-23T02:58:14.331Z",
+  "checkedAt": "2026-11-30T03:38:10.393Z",
   "note": "no site found (36 candidates)"
  },
  "swish": {
@@ -4760,7 +4783,7 @@
   "board": null,
   "careersUrl": "https://two-point-o.com/jobs/",
   "india": false,
-  "checkedAt": "2026-11-23T02:58:12.487Z"
+  "checkedAt": "2026-11-30T03:38:08.636Z"
  },
  "typsybeauty": {
   "key": "typsybeauty",
@@ -5183,9 +5206,9 @@
   "company": "YOGa",
   "domain": "yoga.in",
   "board": null,
-  "careersUrl": "https://yoga.in/join-our-team/",
+  "careersUrl": "https://yoga.in/join",
   "india": true,
-  "checkedAt": "2026-11-23T02:58:24.808Z"
+  "checkedAt": "2026-11-30T03:38:26.339Z"
  },
  "yogacleanair": {
   "key": "yogacleanair",
