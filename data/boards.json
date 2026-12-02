@@ -475,6 +475,15 @@
   "checkedAt": "2026-09-13T10:21:17.745Z",
   "via": "site"
  },
+ "baaz": {
+  "key": "baaz",
+  "company": "Baaz",
+  "domain": "baaz.in",
+  "board": null,
+  "careersUrl": "https://baaz.in/careers",
+  "india": true,
+  "checkedAt": "2026-12-02T17:43:20.849Z"
+ },
  "bakingo": {
   "key": "bakingo",
   "company": "Bakingo",
@@ -1234,7 +1243,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-25T04:59:06.126Z"
+  "checkedAt": "2026-12-02T17:43:20.849Z"
  },
  "cosinerobots": {
   "key": "cosinerobots",
@@ -1934,7 +1943,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-25T04:59:29.432Z",
+  "checkedAt": "2026-12-02T17:43:55.036Z",
   "note": "no site found (36 candidates)"
  },
  "formial": {
@@ -1992,7 +2001,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-11-25T04:59:27.255Z"
+  "checkedAt": "2026-12-02T17:43:45.735Z"
  },
  "fundly": {
   "key": "fundly",
@@ -2625,15 +2634,6 @@
   "india": false,
   "checkedAt": "2026-12-01T11:06:29.702Z"
  },
- "kaapimachines": {
-  "key": "kaapimachines",
-  "company": "Kaapi Machines",
-  "domain": "kaapimachines.com",
-  "board": null,
-  "careersUrl": "https://kaapimachines.com/join-our-community/",
-  "india": true,
-  "checkedAt": "2026-12-01T11:17:03.185Z"
- },
  "karnataka": {
   "key": "karnataka",
   "company": "Karnataka",
@@ -2678,15 +2678,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-01T11:08:05.876Z"
- },
- "kily": {
-  "key": "kily",
-  "company": "Kily",
-  "domain": "kily.ai",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-01T11:17:09.167Z"
  },
  "kineticage": {
   "key": "kineticage",
@@ -2854,7 +2845,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-11-25T04:59:15.536Z"
+  "checkedAt": "2026-12-02T17:43:37.486Z"
  },
  "lemonpeelaivideoproductionplatform": {
   "key": "lemonpeelaivideoproductionplatform",
@@ -3011,26 +3002,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-01T11:12:28.437Z"
- },
- "matelmotion": {
-  "key": "matelmotion",
-  "company": "Matel Motion",
-  "domain": "matelmotion.com",
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-01T11:16:58.863Z",
-  "note": "no site found (36 candidates)"
- },
- "matelmotionenergy": {
-  "key": "matelmotionenergy",
-  "company": "Matel Motion & Energy Solutions",
-  "domain": null,
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-11-28T04:12:39.378Z",
-  "note": "no site found (36 candidates)"
  },
  "matiks": {
   "key": "matiks",
@@ -3341,7 +3312,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-25T04:59:18.863Z"
+  "checkedAt": "2026-12-02T17:43:40.009Z"
  },
  "nepra": {
   "key": "nepra",
@@ -3500,15 +3471,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-01T11:14:14.662Z"
- },
- "nyai": {
-  "key": "nyai",
-  "company": "NYAI",
-  "domain": "nyai.ai",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-01T11:17:11.362Z"
  },
  "obsess": {
   "key": "obsess",
@@ -4006,6 +3968,15 @@
   "india": false,
   "checkedAt": "2026-11-29T03:10:51.168Z"
  },
+ "rangsonsaerospace": {
+  "key": "rangsonsaerospace",
+  "company": "Rangsons Aerospace",
+  "domain": "rangsonsaerospace.com",
+  "board": null,
+  "careersUrl": "https://www.rangsonsaerospace.com/careers",
+  "india": true,
+  "checkedAt": "2026-12-02T17:43:20.849Z"
+ },
  "rapidcanvas": {
   "key": "rapidcanvas",
   "company": "RapidCanvas",
@@ -4041,7 +4012,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-25T04:59:06.126Z"
+  "checkedAt": "2026-12-02T17:43:35.128Z"
  },
  "refitglobal": {
   "key": "refitglobal",
@@ -4292,6 +4263,15 @@
   "india": true,
   "checkedAt": "2026-12-01T11:16:03.009Z"
  },
+ "secretalchemist": {
+  "key": "secretalchemist",
+  "company": "Secret Alchemist",
+  "domain": "secretalchemist.com",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-02T17:43:20.849Z"
+ },
  "seedsfincap": {
   "key": "seedsfincap",
   "company": "Seeds Fincap",
@@ -4346,7 +4326,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-25T04:59:27.662Z",
+  "checkedAt": "2026-12-02T17:43:52.862Z",
   "note": "no site found (36 candidates)"
  },
  "shreeanandhaas": {
@@ -4356,7 +4336,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-25T04:59:11.104Z"
+  "checkedAt": "2026-12-02T17:43:28.894Z"
  },
  "shyammetalics": {
   "key": "shyammetalics",
@@ -4646,20 +4626,6 @@
   "careersUrl": "https://www.sunfox.in/careers",
   "india": true,
   "checkedAt": "2026-11-27T04:27:14.876Z"
- },
- "superleap": {
-  "key": "superleap",
-  "company": "Superleap",
-  "domain": "superleap.com",
-  "board": {
-   "provider": "keka",
-   "slug": "superleap",
-   "url": "https://superleap.keka.com/careers/"
-  },
-  "careersUrl": "https://superleap.com/careers",
-  "india": true,
-  "checkedAt": "2026-09-13T10:22:48.633Z",
-  "via": "probe"
  },
  "supermush": {
   "key": "supermush",
@@ -4976,7 +4942,7 @@
   "board": null,
   "careersUrl": "https://careers.urbanclap.com/",
   "india": true,
-  "checkedAt": "2026-11-25T04:59:21.166Z"
+  "checkedAt": "2026-12-02T17:43:42.982Z"
  },
  "utsav": {
   "key": "utsav",
@@ -4986,15 +4952,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-01T11:14:54.681Z"
- },
- "vaaree": {
-  "key": "vaaree",
-  "company": "Vaaree",
-  "domain": "vaaree.com",
-  "board": null,
-  "careersUrl": "https://vaaree.com/careers",
-  "india": true,
-  "checkedAt": "2026-12-01T11:17:02.539Z"
  },
  "vama": {
   "key": "vama",
@@ -5022,6 +4979,15 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-11-26T04:17:55.259Z"
+ },
+ "vedanova": {
+  "key": "vedanova",
+  "company": "VedaNova",
+  "domain": "vedanova.com",
+  "board": null,
+  "careersUrl": null,
+  "india": false,
+  "checkedAt": "2026-12-02T17:43:20.849Z"
  },
  "vegafin": {
   "key": "vegafin",
@@ -5083,7 +5049,7 @@
   "board": null,
   "careersUrl": "https://vidyakul.com/careers",
   "india": true,
-  "checkedAt": "2026-11-25T04:59:06.126Z"
+  "checkedAt": "2026-12-02T17:43:26.790Z"
  },
  "vingo": {
   "key": "vingo",
