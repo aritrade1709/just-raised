@@ -2075,6 +2075,15 @@
   "india": true,
   "checkedAt": "2026-12-03T21:43:43.048Z"
  },
+ "gauravmunjal": {
+  "key": "gauravmunjal",
+  "company": "Gaurav Munjal",
+  "domain": "gauravmunjal.com",
+  "board": null,
+  "careersUrl": null,
+  "india": false,
+  "checkedAt": "2026-12-05T03:44:19.022Z"
+ },
  "genesis": {
   "key": "genesis",
   "company": "Genesis AI",
@@ -2435,15 +2444,6 @@
   "india": true,
   "checkedAt": "2026-11-20T03:39:40.661Z",
   "via": "site"
- },
- "inaaraneofoods": {
-  "key": "inaaraneofoods",
-  "company": "Inaara NeoFoods",
-  "domain": "inaaraneofoods.com",
-  "board": null,
-  "careersUrl": "https://www.inaaraneofoods.com/careers",
-  "india": true,
-  "checkedAt": "2026-12-03T21:48:45.599Z"
  },
  "indianwalker": {
   "key": "indianwalker",
