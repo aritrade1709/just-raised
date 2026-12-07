@@ -375,7 +375,7 @@
   "board": null,
   "careersUrl": "https://www.astrobase.in/careers",
   "india": true,
-  "checkedAt": "2026-11-30T03:37:59.385Z"
+  "checkedAt": "2026-12-07T03:43:38.624Z"
  },
  "astrobasedevelopingspacexstylereusablerocket": {
   "key": "astrobasedevelopingspacexstylereusablerocket",
@@ -553,7 +553,7 @@
   "board": null,
   "careersUrl": "https://barm.in/careers",
   "india": true,
-  "checkedAt": "2026-11-30T03:38:15.350Z"
+  "checkedAt": "2026-12-07T03:43:53.276Z"
  },
  "batterysmart": {
   "key": "batterysmart",
@@ -664,7 +664,7 @@
   "board": null,
   "careersUrl": "https://www.ga.com/ga-asi-and-3rditech-announce-joint-strategic-partnership-for-cutting-edge-semiconductor-technologies",
   "india": true,
-  "checkedAt": "2026-11-30T03:37:59.386Z"
+  "checkedAt": "2026-12-07T03:43:38.624Z"
  },
  "bhel": {
   "key": "bhel",
@@ -1038,7 +1038,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-11-30T03:37:59.386Z"
+  "checkedAt": "2026-12-07T03:43:43.154Z"
  },
  "cent": {
   "key": "cent",
@@ -1228,15 +1228,6 @@
   "india": true,
   "checkedAt": "2026-11-13T02:48:40.612Z",
   "via": "probe"
- },
- "consint": {
-  "key": "consint",
-  "company": "Consint.AI",
-  "domain": "consint.ai",
-  "board": null,
-  "careersUrl": "https://consint.ai/careers/",
-  "india": true,
-  "checkedAt": "2026-12-01T11:16:38.331Z"
  },
  "copperpilot": {
   "key": "copperpilot",
@@ -1569,7 +1560,7 @@
   "board": null,
   "careersUrl": "https://www.dhruvaspace.com/careers",
   "india": true,
-  "checkedAt": "2026-11-30T03:37:59.386Z"
+  "checkedAt": "2026-12-07T03:43:41.266Z"
  },
  "dialflo": {
   "key": "dialflo",
@@ -2118,15 +2109,6 @@
   "checkedAt": "2026-11-23T02:58:01.212Z",
   "via": "probe"
  },
- "getvantage": {
-  "key": "getvantage",
-  "company": "GetVantage",
-  "domain": "getvantage.co",
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-01T11:16:31.075Z"
- },
  "gharbar": {
   "key": "gharbar",
   "company": "Gharbar",
@@ -2153,7 +2135,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-30T03:38:24.229Z",
+  "checkedAt": "2026-12-07T03:43:54.793Z",
   "note": "no site found (36 candidates)"
  },
  "gramiyaa": {
@@ -2525,15 +2507,6 @@
   "checkedAt": "2026-12-04T11:10:43.522Z",
   "note": "no site found (36 candidates)"
  },
- "inrisk": {
-  "key": "inrisk",
-  "company": "InRisk Labs",
-  "domain": "inrisk.com",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-01T11:16:51.741Z"
- },
  "inspecity": {
   "key": "inspecity",
   "company": "InspeCity",
@@ -2578,6 +2551,16 @@
   "careersUrl": "https://investments.in/category/education-and-careers/",
   "india": true,
   "checkedAt": "2026-12-01T11:15:58.433Z"
+ },
+ "investtrackk": {
+  "key": "investtrackk",
+  "company": "Invest Tech Trackk",
+  "domain": null,
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-07T03:43:38.623Z",
+  "note": "no site found (36 candidates)"
  },
  "ionage": {
   "key": "ionage",
@@ -2678,7 +2661,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-30T03:37:59.386Z"
+  "checkedAt": "2026-12-07T03:43:38.624Z"
  },
  "karta": {
   "key": "karta",
@@ -3151,21 +3134,6 @@
   "india": false,
   "checkedAt": "2026-12-03T21:48:10.848Z"
  },
- "mitti": {
-  "key": "mitti",
-  "company": "Mitti Labs",
-  "domain": "mitti-labs.com",
-  "board": {
-   "provider": "workable",
-   "slug": "mitti-labs",
-   "url": "https://apply.workable.com/mitti-labs/"
-  },
-  "careersUrl": "https://apply.workable.com/mitti-labs/",
-  "india": false,
-  "checkedAt": "2026-09-13T10:22:26.084Z",
-  "note": "board found on site but unreadable: HTTP 429",
-  "via": "site"
- },
  "mobikwik": {
   "key": "mobikwik",
   "company": "MobiKwik",
@@ -3182,7 +3150,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-11-30T03:38:26.563Z"
+  "checkedAt": "2026-12-07T03:44:07.208Z"
  },
  "mochatrade": {
   "key": "mochatrade",
@@ -3806,15 +3774,6 @@
   "india": true,
   "checkedAt": "2026-12-06T03:23:58.967Z"
  },
- "pinegap": {
-  "key": "pinegap",
-  "company": "Pinegap",
-  "domain": "pinegap.store",
-  "board": null,
-  "careersUrl": "https://pinegap.store/careers",
-  "india": true,
-  "checkedAt": "2026-12-01T11:16:21.218Z"
- },
  "piston": {
   "key": "piston",
   "company": "Piston",
@@ -4086,7 +4045,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-30T03:38:25.198Z"
+  "checkedAt": "2026-12-07T03:43:57.871Z"
  },
  "replyall": {
   "key": "replyall",
@@ -4390,7 +4349,7 @@
   "board": null,
   "careersUrl": "https://shyammetalics.com/careers",
   "india": false,
-  "checkedAt": "2026-11-30T03:38:13.730Z"
+  "checkedAt": "2026-12-07T03:43:52.639Z"
  },
  "sima": {
   "key": "sima",
@@ -4659,7 +4618,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-11-30T03:38:10.393Z",
+  "checkedAt": "2026-12-07T03:43:50.441Z",
   "note": "no site found (36 candidates)"
  },
  "swish": {
@@ -4777,6 +4736,15 @@
   "india": true,
   "checkedAt": "2026-12-06T03:25:28.481Z"
  },
+ "trackk": {
+  "key": "trackk",
+  "company": "Trackk",
+  "domain": "trackk.in",
+  "board": null,
+  "careersUrl": "https://trackk.in/careers",
+  "india": true,
+  "checkedAt": "2026-12-07T03:43:38.624Z"
+ },
  "tradl": {
   "key": "tradl",
   "company": "Tradl",
@@ -4858,7 +4826,7 @@
   "board": null,
   "careersUrl": "https://two-point-o.com/jobs/",
   "india": false,
-  "checkedAt": "2026-11-30T03:38:08.636Z"
+  "checkedAt": "2026-12-07T03:43:47.951Z"
  },
  "ultrahuman": {
   "key": "ultrahuman",
@@ -5263,9 +5231,9 @@
   "company": "YOGa",
   "domain": "yoga.in",
   "board": null,
-  "careersUrl": "https://yoga.in/join",
+  "careersUrl": "https://yoga.in/join-our-team/",
   "india": true,
-  "checkedAt": "2026-11-30T03:38:26.339Z"
+  "checkedAt": "2026-12-07T03:44:02.416Z"
  },
  "yogacleanair": {
   "key": "yogacleanair",
@@ -5399,15 +5367,6 @@
   "india": true,
   "checkedAt": "2026-10-08T02:11:34.589Z",
   "via": "probe"
- },
- "zopplersystems": {
-  "key": "zopplersystems",
-  "company": "Zoppler Systems",
-  "domain": "zopplersystems.com",
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-01T11:16:31.381Z"
  },
  "zorit": {
   "key": "zorit",
