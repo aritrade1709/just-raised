@@ -2134,20 +2134,6 @@
   "india": false,
   "checkedAt": "2026-12-09T07:03:05.466Z"
  },
- "freightfox": {
-  "key": "freightfox",
-  "company": "FreightFox",
-  "domain": "freightfox.ai",
-  "board": {
-   "provider": "keka",
-   "slug": "freightfox",
-   "url": "https://freightfox.keka.com/careers/"
-  },
-  "careersUrl": "https://freightfox.keka.com/careers/",
-  "india": true,
-  "checkedAt": "2026-09-21T00:29:02.454Z",
-  "via": "probe"
- },
  "freshleaf": {
   "key": "freshleaf",
   "company": "Freshleaf",
@@ -2265,7 +2251,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-05T03:44:19.022Z"
+  "checkedAt": "2026-12-12T11:56:38.882Z"
  },
  "genesis": {
   "key": "genesis",
@@ -2373,6 +2359,15 @@
   "india": null,
   "checkedAt": "2026-12-09T06:59:41.161Z",
   "note": "no site found (36 candidates)"
+ },
+ "grokalph2cnt": {
+  "key": "grokalph2cnt",
+  "company": "GroKalp H2CNT",
+  "domain": "grokalph2cnt.com",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-12T11:56:38.882Z"
  },
  "growxcdfinance": {
   "key": "growxcdfinance",
@@ -2972,6 +2967,15 @@
   "india": false,
   "checkedAt": "2026-12-06T03:24:11.995Z"
  },
+ "koyal": {
+  "key": "koyal",
+  "company": "Koyal",
+  "domain": "koyal.band",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-12T11:56:38.882Z"
+ },
  "kutlerri": {
   "key": "kutlerri",
   "company": "Kutlerri.ai",
@@ -2999,15 +3003,6 @@
   "india": null,
   "checkedAt": "2026-12-06T03:23:31.951Z",
   "note": "no site found (36 candidates)"
- },
- "lane": {
-  "key": "lane",
-  "company": "Lane",
-  "domain": "lane.in",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:47.647Z"
  },
  "lawvek": {
   "key": "lawvek",
@@ -4492,15 +4487,6 @@
   "checkedAt": "2026-12-11T11:46:07.864Z",
   "note": "no site found (36 candidates)"
  },
- "scrubsy": {
-  "key": "scrubsy",
-  "company": "Scrubsy",
-  "domain": "scrubsy.co.in",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:46.148Z"
- },
  "secretalchemist": {
   "key": "secretalchemist",
   "company": "Secret Alchemist",
@@ -4873,6 +4859,15 @@
   "india": true,
   "checkedAt": "2026-12-09T07:03:06.223Z"
  },
+ "tablespace": {
+  "key": "tablespace",
+  "company": "Table Space",
+  "domain": "tablespace.com",
+  "board": null,
+  "careersUrl": "https://tablespace.com/careers",
+  "india": true,
+  "checkedAt": "2026-12-12T11:56:38.881Z"
+ },
  "tailblazelongevity": {
   "key": "tailblazelongevity",
   "company": "TailBlaze Longevity",
@@ -5215,15 +5210,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-11T11:44:03.072Z"
- },
- "vecton": {
-  "key": "vecton",
-  "company": "Vecton AI",
-  "domain": "vectonai.com",
-  "board": null,
-  "careersUrl": "https://vectonai.com/careers",
-  "india": false,
-  "checkedAt": "2026-12-09T07:06:56.441Z"
  },
  "vectorial": {
   "key": "vectorial",
