@@ -25,7 +25,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:24.871Z",
+  "checkedAt": "2026-12-16T09:58:19.341Z",
   "note": "no site found (36 candidates)"
  },
  "19yearoldzachyadegari": {
@@ -55,7 +55,7 @@
   "board": null,
   "careersUrl": "https://www.72street.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:43.837Z"
+  "checkedAt": "2026-12-16T10:02:36.790Z"
  },
  "7companiesthat": {
   "key": "7companiesthat",
@@ -74,7 +74,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:35.259Z",
+  "checkedAt": "2026-12-16T10:00:32.473Z",
   "note": "no site found (36 candidates)"
  },
  "aceblend": {
@@ -117,7 +117,7 @@
   "board": null,
   "careersUrl": "https://www.aeronsystems.com/careers/",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:32.060Z"
+  "checkedAt": "2026-12-16T10:02:23.942Z"
  },
  "affordplan": {
   "key": "affordplan",
@@ -237,9 +237,9 @@
   "company": "AlgoFET",
   "domain": "algofet.xyz",
   "board": null,
-  "careersUrl": "https://algofet.xyz/careers",
-  "india": null,
-  "checkedAt": "2026-12-09T07:06:15.991Z"
+  "careersUrl": "https://algofet.xyz/careers/",
+  "india": false,
+  "checkedAt": "2026-12-16T10:04:19.612Z"
  },
  "algorithmicbiologics": {
   "key": "algorithmicbiologics",
@@ -266,7 +266,7 @@
   "board": null,
   "careersUrl": "https://allsecurex.com/careers.html",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:04.608Z"
+  "checkedAt": "2026-12-16T10:00:41.499Z"
  },
  "alteon": {
   "key": "alteon",
@@ -275,7 +275,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T07:04:42.219Z"
+  "checkedAt": "2026-12-16T10:02:28.534Z"
  },
  "altm": {
   "key": "altm",
@@ -302,7 +302,7 @@
   "board": null,
   "careersUrl": "https://www.amahahealth.com/careers/?source=ftr",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:44.110Z"
+  "checkedAt": "2026-12-16T09:57:50.170Z"
  },
  "amazon": {
   "key": "amazon",
@@ -395,7 +395,7 @@
   "board": null,
   "careersUrl": "https://www.apollyondynamics.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:57:34.387Z"
+  "checkedAt": "2026-12-16T09:56:34.353Z"
  },
  "arborum": {
   "key": "arborum",
@@ -404,17 +404,17 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:17.273Z",
+  "checkedAt": "2026-12-16T09:57:19.087Z",
   "note": "no site found (36 candidates)"
  },
  "arc": {
   "key": "arc",
-  "company": "ARC",
+  "company": "Arc",
   "domain": "myarc.in",
   "board": null,
   "careersUrl": "https://myarc.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:35.677Z"
+  "checkedAt": "2026-12-16T10:01:20.485Z"
  },
  "arivihan": {
   "key": "arivihan",
@@ -450,7 +450,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:46.288Z"
+  "checkedAt": "2026-12-16T10:03:41.672Z"
  },
  "astrmintelligence": {
   "key": "astrmintelligence",
@@ -478,7 +478,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:57:52.957Z",
+  "checkedAt": "2026-12-16T09:56:47.514Z",
   "note": "no site found (36 candidates)"
  },
  "astrobasejust": {
@@ -488,7 +488,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:57:56.101Z",
+  "checkedAt": "2026-12-16T09:56:50.279Z",
   "note": "no site found (36 candidates)"
  },
  "astrobasespace": {
@@ -498,7 +498,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:57:54.682Z",
+  "checkedAt": "2026-12-16T09:56:49.898Z",
   "note": "no site found (36 candidates)"
  },
  "astrome": {
@@ -526,7 +526,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:36.975Z"
+  "checkedAt": "2026-12-16T10:04:31.350Z"
  },
  "august": {
   "key": "august",
@@ -553,7 +553,7 @@
   "board": null,
   "careersUrl": "https://ausperbio.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T07:04:05.289Z"
+  "checkedAt": "2026-12-16T10:01:59.902Z"
  },
  "autoheal": {
   "key": "autoheal",
@@ -562,7 +562,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:27.848Z"
+  "checkedAt": "2026-12-16T09:58:23.221Z"
  },
  "auxoai": {
   "key": "auxoai",
@@ -665,11 +665,11 @@
  "basil": {
   "key": "basil",
   "company": "Basil",
-  "domain": "basilnow.com",
+  "domain": "basil.health",
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:23.402Z"
+  "checkedAt": "2026-12-16T09:56:11.721Z"
  },
  "batterysmart": {
   "key": "batterysmart",
@@ -678,7 +678,7 @@
   "board": null,
   "careersUrl": "https://batterysmart.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:17.515Z"
+  "checkedAt": "2026-12-16T09:58:09.099Z"
  },
  "bcci": {
   "key": "bcci",
@@ -696,7 +696,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:58:20.468Z"
+  "checkedAt": "2026-12-16T09:57:21.133Z"
  },
  "beclinical": {
   "key": "beclinical",
@@ -705,7 +705,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:54.669Z"
+  "checkedAt": "2026-12-16T10:03:47.387Z"
  },
  "bengaluru": {
   "key": "bengaluru",
@@ -714,7 +714,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:58:06.682Z"
+  "checkedAt": "2026-12-16T09:57:07.655Z"
  },
  "bengaluruheadquarteredcredfix": {
   "key": "bengaluruheadquarteredcredfix",
@@ -723,7 +723,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:26.315Z",
+  "checkedAt": "2026-12-16T09:58:20.445Z",
   "note": "no site found (36 candidates)"
  },
  "betterhood": {
@@ -807,7 +807,7 @@
   "board": null,
   "careersUrl": "https://www.getbiostack.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:48.948Z"
+  "checkedAt": "2026-12-16T09:57:50.928Z"
  },
  "biryanibees": {
   "key": "biryanibees",
@@ -839,7 +839,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:28.192Z"
+  "checkedAt": "2026-12-16T10:01:13.711Z"
  },
  "blitz": {
   "key": "blitz",
@@ -885,7 +885,7 @@
   "board": null,
   "careersUrl": "https://blurindia.com/pages/join-team-blur",
   "india": true,
-  "checkedAt": "2026-12-09T06:57:43.870Z"
+  "checkedAt": "2026-12-16T09:56:42.384Z"
  },
  "blurcosmetics": {
   "key": "blurcosmetics",
@@ -1020,7 +1020,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:07.976Z"
+  "checkedAt": "2026-12-16T10:04:00.052Z"
  },
  "bucketlistt": {
   "key": "bucketlistt",
@@ -1029,7 +1029,7 @@
   "board": null,
   "careersUrl": "https://www.bucketlistt.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:07.505Z"
+  "checkedAt": "2026-12-16T09:57:10.083Z"
  },
  "butterflylearnings": {
   "key": "butterflylearnings",
@@ -1038,7 +1038,7 @@
   "board": null,
   "careersUrl": "https://www.butterflylearnings.com/career",
   "india": true,
-  "checkedAt": "2026-12-09T07:06:14.088Z"
+  "checkedAt": "2026-12-16T10:04:15.692Z"
  },
  "byteask": {
   "key": "byteask",
@@ -1148,7 +1148,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:38.040Z"
+  "checkedAt": "2026-12-16T10:00:36.274Z"
  },
  "carrummobility": {
   "key": "carrummobility",
@@ -1157,7 +1157,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:03:21.546Z",
+  "checkedAt": "2026-12-16T10:01:04.996Z",
   "note": "no site found (36 candidates)"
  },
  "cellegant": {
@@ -1203,7 +1203,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:04:55.068Z",
+  "checkedAt": "2026-12-16T10:02:54.739Z",
   "note": "no site found (36 candidates)"
  },
  "chosen": {
@@ -1236,7 +1236,7 @@
   "board": null,
   "careersUrl": "https://circolife.com/career",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:29.676Z"
+  "checkedAt": "2026-12-16T10:01:14.682Z"
  },
  "clarc": {
   "key": "clarc",
@@ -1290,7 +1290,7 @@
   "board": null,
   "careersUrl": "https://clinicsoncloud.com/careers/",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:28.533Z"
+  "checkedAt": "2026-12-16T09:57:27.885Z"
  },
  "cloglondon": {
   "key": "cloglondon",
@@ -1318,7 +1318,7 @@
   "board": null,
   "careersUrl": "https://club.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T07:05:27.561Z"
+  "checkedAt": "2026-12-16T10:03:23.219Z"
  },
  "clueso": {
   "key": "clueso",
@@ -1341,7 +1341,7 @@
   "board": null,
   "careersUrl": "http://twitter.com/careercomet",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:19.018Z"
+  "checkedAt": "2026-12-16T10:02:11.314Z"
  },
  "cometsneakerbrand": {
   "key": "cometsneakerbrand",
@@ -1360,7 +1360,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:41.559Z"
+  "checkedAt": "2026-12-16T09:56:35.299Z"
  },
  "conclave2026": {
   "key": "conclave2026",
@@ -1402,7 +1402,7 @@
   "board": null,
   "careersUrl": "https://copperpilot.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:43.495Z"
+  "checkedAt": "2026-12-16T09:57:47.309Z"
  },
  "coratia": {
   "key": "coratia",
@@ -1429,7 +1429,7 @@
   "board": null,
   "careersUrl": "https://cosinerobots.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:57:56.625Z"
+  "checkedAt": "2026-12-16T09:56:57.931Z"
  },
  "cosmochute": {
   "key": "cosmochute",
@@ -1452,7 +1452,7 @@
   "board": null,
   "careersUrl": "https://www.linkedin.com/posts/cosmoserve-space_cosmoservespace-hiring-joinourteam-activity-7348305536351670274-fnmr",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:22.508Z"
+  "checkedAt": "2026-12-16T09:57:22.308Z"
  },
  "cosmoservespace": {
   "key": "cosmoservespace",
@@ -1489,7 +1489,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:25.006Z"
+  "checkedAt": "2026-12-16T10:03:16.220Z"
  },
  "cradlewise": {
   "key": "cradlewise",
@@ -1498,7 +1498,7 @@
   "board": null,
   "careersUrl": "https://cradlewise.com/en-US/careers",
   "india": false,
-  "checkedAt": "2026-12-09T07:04:15.171Z"
+  "checkedAt": "2026-12-16T10:02:10.805Z"
  },
  "craevfoods": {
   "key": "craevfoods",
@@ -1525,7 +1525,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:04:23.320Z"
+  "checkedAt": "2026-12-16T10:02:16.260Z"
  },
  "cremecastle": {
   "key": "cremecastle",
@@ -1561,7 +1561,7 @@
   "board": null,
   "careersUrl": "https://www.ctrls.com/careers/",
   "india": true,
-  "checkedAt": "2026-12-09T07:06:01.372Z"
+  "checkedAt": "2026-12-16T10:03:52.765Z"
  },
  "curaa": {
   "key": "curaa",
@@ -1570,7 +1570,7 @@
   "board": null,
   "careersUrl": "https://curaa.in/jobs",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:22.555Z"
+  "checkedAt": "2026-12-16T10:03:12.951Z"
  },
  "curebay": {
   "key": "curebay",
@@ -1648,7 +1648,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:54.044Z"
+  "checkedAt": "2026-12-16T10:01:42.224Z"
  },
  "dartle": {
   "key": "dartle",
@@ -1657,7 +1657,7 @@
   "board": null,
   "careersUrl": "https://dartle.app/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:34.732Z"
+  "checkedAt": "2026-12-16T10:00:31.974Z"
  },
  "darwinbox": {
   "key": "darwinbox",
@@ -1678,9 +1678,10 @@
   "company": "Dectrocel",
   "domain": "dectrocel.com",
   "board": null,
-  "careersUrl": "https://dectrocel.com/careers",
+  "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:54.145Z"
+  "checkedAt": "2026-12-16T10:01:44.559Z",
+  "note": "no site found (36 candidates)"
  },
  "deepconnection": {
   "key": "deepconnection",
@@ -1689,7 +1690,7 @@
   "board": null,
   "careersUrl": "https://deepconnection.life/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:51.426Z"
+  "checkedAt": "2026-12-16T10:01:40.967Z"
  },
  "deepsector": {
   "key": "deepsector",
@@ -1718,15 +1719,6 @@
   "careersUrl": null,
   "india": null,
   "checkedAt": "2026-12-13T09:46:34.998Z"
- },
- "dehaathonestfarms": {
-  "key": "dehaathonestfarms",
-  "company": "DeHaat Honest Farms",
-  "domain": "honestfarms.com",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:34.912Z"
  },
  "demoverse": {
   "key": "demoverse",
@@ -1780,7 +1772,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:17.398Z"
+  "checkedAt": "2026-12-16T10:01:03.767Z"
  },
  "digidukan": {
   "key": "digidukan",
@@ -1789,7 +1781,7 @@
   "board": null,
   "careersUrl": "https://digidukan.com/careers",
   "india": null,
-  "checkedAt": "2026-12-09T07:06:25.855Z"
+  "checkedAt": "2026-12-16T10:04:32.860Z"
  },
  "digitalpaani": {
   "key": "digitalpaani",
@@ -1798,7 +1790,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:34.663Z"
+  "checkedAt": "2026-12-16T10:01:19.842Z"
  },
  "disha": {
   "key": "disha",
@@ -1807,7 +1799,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:30.131Z"
+  "checkedAt": "2026-12-16T09:58:31.860Z"
  },
  "dishaformerlyknownascurelink": {
   "key": "dishaformerlyknownascurelink",
@@ -1864,7 +1856,7 @@
   "board": null,
   "careersUrl": "https://www.docpharma.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:23.299Z"
+  "checkedAt": "2026-12-16T10:02:15.340Z"
  },
  "docterz": {
   "key": "docterz",
@@ -1901,7 +1893,7 @@
   "board": null,
   "careersUrl": "https://dreamteam.co.in/jobs/",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:12.807Z"
+  "checkedAt": "2026-12-16T09:57:14.658Z"
  },
  "drivn": {
   "key": "drivn",
@@ -1919,7 +1911,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:04:14.549Z"
+  "checkedAt": "2026-12-16T10:02:05.130Z"
  },
  "dubdub": {
   "key": "dubdub",
@@ -1929,6 +1921,15 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-11T11:44:04.197Z"
+ },
+ "dynolt": {
+  "key": "dynolt",
+  "company": "Dynolt",
+  "domain": "dynolt.com",
+  "board": null,
+  "careersUrl": "https://dynolt.com/join-us",
+  "india": false,
+  "checkedAt": "2026-12-16T09:56:08.088Z"
  },
  "e2enetworks": {
   "key": "e2enetworks",
@@ -1946,7 +1947,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:31.778Z"
+  "checkedAt": "2026-12-16T09:56:30.472Z"
  },
  "ecosys": {
   "key": "ecosys",
@@ -1964,7 +1965,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:23.403Z"
+  "checkedAt": "2026-12-16T09:56:08.088Z"
  },
  "edgeverse": {
   "key": "edgeverse",
@@ -1973,7 +1974,7 @@
   "board": null,
   "careersUrl": "https://edgeverse.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:49.339Z"
+  "checkedAt": "2026-12-16T10:02:54.330Z"
  },
  "edt": {
   "key": "edt",
@@ -2070,7 +2071,7 @@
   "board": null,
   "careersUrl": "https://evenhealthcare.com/join",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:09.073Z"
+  "checkedAt": "2026-12-16T09:57:59.072Z"
  },
  "exatron": {
   "key": "exatron",
@@ -2133,12 +2134,12 @@
  },
  "finnyclub": {
   "key": "finnyclub",
-  "company": "Finny Club",
+  "company": "Finny.club",
   "domain": "finnyclub.com",
   "board": null,
   "careersUrl": "https://finnyclub.com/careers",
   "india": null,
-  "checkedAt": "2026-12-09T06:58:09.101Z"
+  "checkedAt": "2026-12-16T09:57:11.893Z"
  },
  "firi": {
   "key": "firi",
@@ -2149,6 +2150,15 @@
   "india": false,
   "checkedAt": "2026-12-13T09:49:59.759Z"
  },
+ "firstclub": {
+  "key": "firstclub",
+  "company": "FirstClub",
+  "domain": "firstclub.co.in",
+  "board": null,
+  "careersUrl": "https://firstclub.greythr.com/hire/jobs/",
+  "india": true,
+  "checkedAt": "2026-12-16T09:56:24.096Z"
+ },
  "firstcoffee": {
   "key": "firstcoffee",
   "company": "First Coffee",
@@ -2156,7 +2166,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:55.327Z"
+  "checkedAt": "2026-12-16T10:03:50.535Z"
  },
  "firstwork": {
   "key": "firstwork",
@@ -2222,7 +2232,7 @@
   "board": null,
   "careersUrl": "https://forusinvest.com/jobs",
   "india": false,
-  "checkedAt": "2026-12-09T07:03:05.466Z"
+  "checkedAt": "2026-12-16T10:00:42.553Z"
  },
  "freefly": {
   "key": "freefly",
@@ -2296,7 +2306,7 @@
   "board": null,
   "careersUrl": "https://fundly.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:33.570Z"
+  "checkedAt": "2026-12-16T10:01:15.000Z"
  },
  "furnishka": {
   "key": "furnishka",
@@ -2309,12 +2319,12 @@
  },
  "furrmate": {
   "key": "furrmate",
-  "company": "FurrMate",
+  "company": "FURRMATE",
   "domain": "furrmate.com",
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:43.884Z"
+  "checkedAt": "2026-12-16T09:56:50.587Z"
  },
  "furtilo": {
   "key": "furtilo",
@@ -2366,6 +2376,15 @@
   "checkedAt": "2026-11-23T02:58:01.212Z",
   "via": "probe"
  },
+ "genworkshealth": {
+  "key": "genworkshealth",
+  "company": "GenWorks Health",
+  "domain": "genworkshealth.com",
+  "board": null,
+  "careersUrl": "https://genworkshealth.com/careers",
+  "india": true,
+  "checkedAt": "2026-12-16T09:56:08.087Z"
+ },
  "gharbar": {
   "key": "gharbar",
   "company": "Gharbar",
@@ -2411,7 +2430,7 @@
   "board": null,
   "careersUrl": "https://graphai.io/careers/",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:11.265Z"
+  "checkedAt": "2026-12-16T10:00:38.272Z"
  },
  "gravity": {
   "key": "gravity",
@@ -2456,7 +2475,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:41.161Z",
+  "checkedAt": "2026-12-16T10:00:39.769Z",
   "note": "no site found (36 candidates)"
  },
  "grokalph2cnt": {
@@ -2598,7 +2617,7 @@
   "board": null,
   "careersUrl": "https://jobs.heromotocorp.com/viewalljobs",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:48.080Z"
+  "checkedAt": "2026-12-16T10:02:44.170Z"
  },
  "herspace": {
   "key": "herspace",
@@ -2616,7 +2635,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:03:25.962Z",
+  "checkedAt": "2026-12-16T10:01:11.071Z",
   "note": "no site found (36 candidates)"
  },
  "hesper": {
@@ -2635,7 +2654,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:15.927Z",
+  "checkedAt": "2026-12-16T09:58:08.910Z",
   "note": "no site found (36 candidates)"
  },
  "hughesprecision": {
@@ -2673,7 +2692,7 @@
   "board": null,
   "careersUrl": "https://hunar.ai/solutions/hiring",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:10.055Z"
+  "checkedAt": "2026-12-16T09:58:01.043Z"
  },
  "hundopizza": {
   "key": "hundopizza",
@@ -2691,7 +2710,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:58:30.551Z"
+  "checkedAt": "2026-12-16T09:57:37.202Z"
  },
  "i": {
   "key": "i",
@@ -2729,7 +2748,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T07:03:14.204Z"
+  "checkedAt": "2026-12-16T10:00:55.820Z"
  },
  "imprint": {
   "key": "imprint",
@@ -2812,7 +2831,7 @@
   "board": null,
   "careersUrl": "https://www.inspecity.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:57.288Z"
+  "checkedAt": "2026-12-16T10:03:00.938Z"
  },
  "instaastro": {
   "key": "instaastro",
@@ -2821,7 +2840,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:04:55.095Z"
+  "checkedAt": "2026-12-16T10:02:57.938Z"
  },
  "instinct": {
   "key": "instinct",
@@ -2867,7 +2886,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:57:57.853Z",
+  "checkedAt": "2026-12-16T09:57:00.324Z",
   "note": "no site found (36 candidates)"
  },
  "islandbeauty": {
@@ -2904,7 +2923,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:39.274Z"
+  "checkedAt": "2026-12-16T10:01:22.459Z"
  },
  "jagdishfarshan": {
   "key": "jagdishfarshan",
@@ -2913,7 +2932,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:04:22.262Z"
+  "checkedAt": "2026-12-16T10:02:13.961Z"
  },
  "jagruti": {
   "key": "jagruti",
@@ -2941,7 +2960,7 @@
   "board": null,
   "careersUrl": "https://jaipurrobotics.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:44.365Z"
+  "checkedAt": "2026-12-16T10:01:29.192Z"
  },
  "johnaic": {
   "key": "johnaic",
@@ -2950,7 +2969,7 @@
   "board": null,
   "careersUrl": "https://johnaic.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T06:58:06.749Z"
+  "checkedAt": "2026-12-16T09:57:08.642Z"
  },
  "kara": {
   "key": "kara",
@@ -2980,6 +2999,15 @@
   "checkedAt": "2026-12-11T11:42:38.564Z",
   "note": "no site found (36 candidates)"
  },
+ "kello": {
+  "key": "kello",
+  "company": "Kello",
+  "domain": "kello.ai",
+  "board": null,
+  "careersUrl": "https://kello.ai/careers",
+  "india": true,
+  "checkedAt": "2026-12-16T09:56:08.088Z"
+ },
  "kepleraerospace": {
   "key": "kepleraerospace",
   "company": "Kepler Aerospace",
@@ -2987,7 +3015,7 @@
   "board": null,
   "careersUrl": "https://careers.kepleraero.com/",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:31.543Z"
+  "checkedAt": "2026-12-16T10:02:19.927Z"
  },
  "khyaal": {
   "key": "khyaal",
@@ -2996,7 +3024,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:32.209Z"
+  "checkedAt": "2026-12-16T09:58:33.138Z"
  },
  "kiddo": {
   "key": "kiddo",
@@ -3005,7 +3033,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:36.759Z"
+  "checkedAt": "2026-12-16T10:00:32.999Z"
  },
  "kineticage": {
   "key": "kineticage",
@@ -3137,7 +3165,7 @@
   "board": null,
   "careersUrl": "https://leanwatts.com/explore-careeres-at-leanwatts/",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:11.950Z"
+  "checkedAt": "2026-12-16T10:02:41.132Z"
  },
  "legendoftoys": {
   "key": "legendoftoys",
@@ -3146,7 +3174,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:58:02.539Z"
+  "checkedAt": "2026-12-16T09:57:03.526Z"
  },
  "legora": {
   "key": "legora",
@@ -3173,7 +3201,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:05.201Z",
+  "checkedAt": "2026-12-16T09:57:05.115Z",
   "note": "no site found (36 candidates)"
  },
  "lickicious": {
@@ -3183,16 +3211,7 @@
   "board": null,
   "careersUrl": "https://www.lickicious.com/products/lickicious-bone-joint-syrup-for-dogs-cats",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:48.743Z"
- },
- "lissun": {
-  "key": "lissun",
-  "company": "Lissun",
-  "domain": "lissun.app",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:33.089Z"
+  "checkedAt": "2026-12-16T10:01:36.478Z"
  },
  "live2": {
   "key": "live2",
@@ -3228,7 +3247,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:19.580Z",
+  "checkedAt": "2026-12-16T09:57:19.124Z",
   "note": "no site found (5 candidates)"
  },
  "ltts": {
@@ -3238,7 +3257,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:07.801Z"
+  "checkedAt": "2026-12-16T09:57:58.868Z"
  },
  "lumio": {
   "key": "lumio",
@@ -3302,7 +3321,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:04:21.529Z",
+  "checkedAt": "2026-12-16T10:02:12.648Z",
   "note": "no site found (36 candidates)"
  },
  "manastuspace": {
@@ -3321,7 +3340,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:23.957Z"
+  "checkedAt": "2026-12-16T10:01:09.382Z"
  },
  "matiks": {
   "key": "matiks",
@@ -3330,7 +3349,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T06:58:47.920Z"
+  "checkedAt": "2026-12-16T09:57:50.718Z"
  },
  "matter": {
   "key": "matter",
@@ -3339,7 +3358,7 @@
   "board": null,
   "careersUrl": "https://www.matter.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:38.141Z"
+  "checkedAt": "2026-12-16T10:03:28.544Z"
  },
  "mattermotorworks": {
   "key": "mattermotorworks",
@@ -3348,7 +3367,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:05:36.083Z",
+  "checkedAt": "2026-12-16T10:03:26.360Z",
   "note": "no site found (36 candidates)"
  },
  "matters": {
@@ -3372,7 +3391,7 @@
   "board": null,
   "careersUrl": "https://medulance.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:11.685Z"
+  "checkedAt": "2026-12-16T10:02:00.039Z"
  },
  "mesaschoolofbusiness": {
   "key": "mesaschoolofbusiness",
@@ -3458,7 +3477,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:58:40.588Z"
+  "checkedAt": "2026-12-16T09:57:40.090Z"
  },
  "modal": {
   "key": "modal",
@@ -3476,7 +3495,7 @@
   "board": null,
   "careersUrl": "https://mokobara.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:54.441Z"
+  "checkedAt": "2026-12-16T10:01:47.760Z"
  },
  "moneyboxxfinance": {
   "key": "moneyboxxfinance",
@@ -3614,7 +3633,7 @@
   "board": null,
   "careersUrl": "https://navana.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:45.535Z"
+  "checkedAt": "2026-12-16T10:01:34.912Z"
  },
  "navi": {
   "key": "navi",
@@ -3623,7 +3642,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:57:23.403Z"
+  "checkedAt": "2026-12-16T09:56:22.594Z"
  },
  "navitas": {
   "key": "navitas",
@@ -3638,15 +3657,6 @@
   "india": true,
   "checkedAt": "2026-11-30T03:38:10.204Z",
   "via": "site"
- },
- "neogeo": {
-  "key": "neogeo",
-  "company": "NeoGeo",
-  "domain": "neogeo.ai",
-  "board": null,
-  "careersUrl": "https://cats.neogeo.ai:5505/careers",
-  "india": true,
-  "checkedAt": "2026-12-11T11:48:41.195Z"
  },
  "neogrowth": {
   "key": "neogrowth",
@@ -3690,7 +3700,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:57:47.490Z"
+  "checkedAt": "2026-12-16T09:56:43.339Z"
  },
  "neuromodaqua": {
   "key": "neuromodaqua",
@@ -3699,7 +3709,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:10.066Z"
+  "checkedAt": "2026-12-16T10:04:08.432Z"
  },
  "nexonomniverse": {
   "key": "nexonomniverse",
@@ -3755,7 +3765,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:41.715Z",
+  "checkedAt": "2026-12-16T09:57:40.574Z",
   "note": "no site found (36 candidates)"
  },
  "nua": {
@@ -3765,7 +3775,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T07:03:44.269Z"
+  "checkedAt": "2026-12-16T10:01:29.039Z"
  },
  "nusynth": {
   "key": "nusynth",
@@ -3827,7 +3837,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:04.737Z"
+  "checkedAt": "2026-12-16T10:03:05.789Z"
  },
  "obsess": {
   "key": "obsess",
@@ -3836,7 +3846,7 @@
   "board": null,
   "careersUrl": "https://obsess.co/careers",
   "india": null,
-  "checkedAt": "2026-12-09T06:58:39.076Z"
+  "checkedAt": "2026-12-16T09:57:32.710Z"
  },
  "odishaaicoe": {
   "key": "odishaaicoe",
@@ -3899,7 +3909,7 @@
   "board": null,
   "careersUrl": "https://omegaseikimobility.com/career/",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:02.361Z"
+  "checkedAt": "2026-12-16T10:03:05.549Z"
  },
  "onestack": {
   "key": "onestack",
@@ -3927,7 +3937,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:20.722Z"
+  "checkedAt": "2026-12-16T09:58:13.064Z"
  },
  "onya": {
   "key": "onya",
@@ -3954,7 +3964,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T07:04:42.960Z",
+  "checkedAt": "2026-12-16T10:02:36.295Z",
   "note": "no site found (36 candidates)"
  },
  "orangeretailfinance": {
@@ -3964,7 +3974,7 @@
   "board": null,
   "careersUrl": "https://orangeretailfinance.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:27.727Z"
+  "checkedAt": "2026-12-16T09:58:22.796Z"
  },
  "osso": {
   "key": "osso",
@@ -4050,7 +4060,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:03.768Z"
+  "checkedAt": "2026-12-16T10:03:57.643Z"
  },
  "peepbeauty": {
   "key": "peepbeauty",
@@ -4086,7 +4096,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:18.987Z",
+  "checkedAt": "2026-12-16T09:58:11.185Z",
   "note": "no site found (36 candidates)"
  },
  "phaseii": {
@@ -4150,6 +4160,16 @@
   "checkedAt": "2026-09-13T10:16:58.819Z",
   "via": "site"
  },
+ "plushmiles": {
+  "key": "plushmiles",
+  "company": "Plush Miles",
+  "domain": null,
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-16T09:56:08.088Z",
+  "note": "no site found (36 candidates)"
+ },
  "popoglobal": {
   "key": "popoglobal",
   "company": "Popo Global",
@@ -4157,7 +4177,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:40.349Z",
+  "checkedAt": "2026-12-16T10:00:37.017Z",
   "note": "no site found (36 candidates)"
  },
  "powerupmoney": {
@@ -4167,7 +4187,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:30.327Z",
+  "checkedAt": "2026-12-16T09:57:30.216Z",
   "note": "no site found (36 candidates)"
  },
  "premasbiotech": {
@@ -4250,7 +4270,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T06:59:17.773Z"
+  "checkedAt": "2026-12-16T09:58:10.330Z"
  },
  "qbmen": {
   "key": "qbmen",
@@ -4277,7 +4297,7 @@
   "board": null,
   "careersUrl": "https://www.qnulabs.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:00.571Z"
+  "checkedAt": "2026-12-16T09:57:55.792Z"
  },
  "qpiai": {
   "key": "qpiai",
@@ -4295,7 +4315,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T06:57:52.850Z"
+  "checkedAt": "2026-12-16T09:56:46.922Z"
  },
  "quanfluence": {
   "key": "quanfluence",
@@ -4322,7 +4342,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:58:39.202Z",
+  "checkedAt": "2026-12-16T09:57:37.965Z",
   "note": "no site found (36 candidates)"
  },
  "qwikbuild": {
@@ -4423,7 +4443,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T06:59:00.057Z"
+  "checkedAt": "2026-12-16T09:57:42.636Z"
  },
  "revrag": {
   "key": "revrag",
@@ -4433,15 +4453,6 @@
   "careersUrl": "https://revrag-ai.com/careers",
   "india": false,
   "checkedAt": "2026-12-11T11:45:11.256Z"
- },
- "rezolv": {
-  "key": "rezolv",
-  "company": "Rezolv",
-  "domain": "rezolv.com",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:30.777Z"
  },
  "rigi": {
   "key": "rigi",
@@ -4464,7 +4475,7 @@
   "board": null,
   "careersUrl": "https://www.ringg.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:16.999Z"
+  "checkedAt": "2026-12-16T10:03:31.469Z"
  },
  "rio": {
   "key": "rio",
@@ -4550,7 +4561,7 @@
   "board": null,
   "careersUrl": "https://runable.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:12.306Z"
+  "checkedAt": "2026-12-16T10:03:09.108Z"
  },
  "safebox": {
   "key": "safebox",
@@ -4559,7 +4570,7 @@
   "board": null,
   "careersUrl": "https://safebox.life/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:03:23.353Z"
+  "checkedAt": "2026-12-16T10:01:08.137Z"
  },
  "samannow": {
   "key": "samannow",
@@ -4587,15 +4598,6 @@
   "checkedAt": "2026-11-22T02:29:59.577Z",
   "via": "site"
  },
- "scikiq": {
-  "key": "scikiq",
-  "company": "SCIKIQ",
-  "domain": "scikiq.com",
-  "board": null,
-  "careersUrl": "https://scikiq.com/career",
-  "india": true,
-  "checkedAt": "2026-12-09T07:06:35.438Z"
- },
  "scimplify": {
   "key": "scimplify",
   "company": "Scimplify",
@@ -4620,7 +4622,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:27.291Z"
+  "checkedAt": "2026-12-16T10:03:18.217Z"
  },
  "scooterhas": {
   "key": "scooterhas",
@@ -4773,7 +4775,7 @@
   "board": null,
   "careersUrl": "https://slice.bank.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:57:23.403Z"
+  "checkedAt": "2026-12-16T09:56:18.498Z"
  },
  "soberco": {
   "key": "soberco",
@@ -4792,7 +4794,7 @@
   "board": null,
   "careersUrl": "https://sofacet.com/join",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:15.694Z"
+  "checkedAt": "2026-12-16T09:58:06.416Z"
  },
  "soket": {
   "key": "soket",
@@ -4862,7 +4864,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T07:03:40.153Z",
+  "checkedAt": "2026-12-16T10:01:26.464Z",
   "note": "no site found (36 candidates)"
  },
  "spacex": {
@@ -4965,7 +4967,7 @@
   "board": null,
   "careersUrl": "https://www.sugarcosmetics.com/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:02.934Z"
+  "checkedAt": "2026-12-16T10:01:52.130Z"
  },
  "sukm": {
   "key": "sukm",
@@ -5019,8 +5021,8 @@
   "domain": "swish.in",
   "board": null,
   "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-09T07:03:06.223Z"
+  "india": null,
+  "checkedAt": "2026-12-16T10:00:44.407Z"
  },
  "tablespace": {
   "key": "tablespace",
@@ -5080,7 +5082,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:21.458Z",
+  "checkedAt": "2026-12-16T09:58:13.460Z",
   "note": "no site found (36 candidates)"
  },
  "tessolvesemiconductor": {
@@ -5090,7 +5092,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-09T06:59:22.935Z",
+  "checkedAt": "2026-12-16T09:58:16.753Z",
   "note": "no site found (36 candidates)"
  },
  "theater": {
@@ -5100,7 +5102,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:11.456Z"
+  "checkedAt": "2026-12-16T10:00:48.607Z"
  },
  "thenudge": {
   "key": "thenudge",
@@ -5135,7 +5137,7 @@
   "board": null,
   "careersUrl": "https://thirdwavecoffee.in/pages/career",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:45.063Z"
+  "checkedAt": "2026-12-16T10:03:37.116Z"
  },
  "timbuckdo": {
   "key": "timbuckdo",
@@ -5162,7 +5164,7 @@
   "board": null,
   "careersUrl": "https://tradl.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:58:53.766Z"
+  "checkedAt": "2026-12-16T09:57:53.525Z"
  },
  "transbnk": {
   "key": "transbnk",
@@ -5208,7 +5210,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:10.406Z"
+  "checkedAt": "2026-12-16T10:04:15.548Z"
  },
  "trucksup": {
   "key": "trucksup",
@@ -5217,7 +5219,7 @@
   "board": null,
   "careersUrl": "https://trucksup.com/career/",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:01.473Z"
+  "checkedAt": "2026-12-16T10:03:05.443Z"
  },
  "trueartis": {
   "key": "trueartis",
@@ -5319,7 +5321,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T06:57:23.403Z"
+  "checkedAt": "2026-12-16T09:56:15.786Z"
  },
  "uniqyou": {
   "key": "uniqyou",
@@ -5382,7 +5384,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:05:39.797Z"
+  "checkedAt": "2026-12-16T10:03:36.981Z"
  },
  "vama": {
   "key": "vama",
@@ -5507,7 +5509,7 @@
   "board": null,
   "careersUrl": "https://vlcc.com/career",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:03.452Z"
+  "checkedAt": "2026-12-16T10:01:56.664Z"
  },
  "vouch": {
   "key": "vouch",
@@ -5548,7 +5550,7 @@
   "board": null,
   "careersUrl": "https://water.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:47.945Z"
+  "checkedAt": "2026-12-16T10:03:42.765Z"
  },
  "waterrobotics": {
   "key": "waterrobotics",
@@ -5557,7 +5559,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-09T07:05:54.322Z"
+  "checkedAt": "2026-12-16T10:03:43.251Z"
  },
  "willjini": {
   "key": "willjini",
@@ -5567,20 +5569,6 @@
   "careersUrl": "https://www.willjini.com/services/joint-will/",
   "india": true,
   "checkedAt": "2026-12-11T11:46:15.839Z"
- },
- "wisprflow": {
-  "key": "wisprflow",
-  "company": "Wispr Flow",
-  "domain": "wisprflow.ai",
-  "board": {
-   "provider": "ashby",
-   "slug": "wispr-flow",
-   "url": "https://jobs.ashbyhq.com/wispr-flow"
-  },
-  "careersUrl": "https://wisprflow.ai/careers",
-  "india": true,
-  "checkedAt": "2026-09-13T10:20:02.144Z",
-  "via": "site"
  },
  "wonderful": {
   "key": "wonderful",
@@ -5621,7 +5609,7 @@
   "board": null,
   "careersUrl": "https://www.xpressbees.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T06:58:13.944Z"
+  "checkedAt": "2026-12-16T09:57:17.716Z"
  },
  "xstep": {
   "key": "xstep",
@@ -5639,7 +5627,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:06:25.448Z"
+  "checkedAt": "2026-12-16T10:04:21.762Z"
  },
  "yatrikart": {
   "key": "yatrikart",
@@ -5666,7 +5654,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:04:44.789Z",
+  "checkedAt": "2026-12-16T10:02:39.282Z",
   "note": "no site found (36 candidates)"
  },
  "yumaenergy": {
@@ -5676,7 +5664,7 @@
   "board": null,
   "careersUrl": "https://www.yuma-energy.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T07:04:26.715Z"
+  "checkedAt": "2026-12-16T10:02:16.447Z"
  },
  "zaperon": {
   "key": "zaperon",
@@ -5694,7 +5682,7 @@
   "board": null,
   "careersUrl": "https://www.zavya.co/pages/careers",
   "india": true,
-  "checkedAt": "2026-12-09T06:57:59.716Z"
+  "checkedAt": "2026-12-16T09:57:01.550Z"
  },
  "zaydn": {
   "key": "zaydn",
@@ -5703,7 +5691,7 @@
   "board": null,
   "careersUrl": "https://zaydn.com/careers",
   "india": null,
-  "checkedAt": "2026-12-09T07:06:10.036Z"
+  "checkedAt": "2026-12-16T10:04:06.627Z"
  },
  "zenalyst": {
   "key": "zenalyst",
@@ -5712,16 +5700,16 @@
   "board": null,
   "careersUrl": "https://zenalyst.ai/company/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:05:56.802Z"
+  "checkedAt": "2026-12-16T10:03:51.594Z"
  },
  "zenergize": {
   "key": "zenergize",
-  "company": "Zenergize",
+  "company": "Zenergize Technologies",
   "domain": "zenergize.in",
   "board": null,
   "careersUrl": "https://zenergize.in/careers",
   "india": true,
-  "checkedAt": "2026-12-09T07:04:35.286Z"
+  "checkedAt": "2026-12-16T10:02:27.440Z"
  },
  "zeroharmsciences": {
   "key": "zeroharmsciences",
@@ -5730,7 +5718,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-09T07:03:29.066Z"
+  "checkedAt": "2026-12-16T10:01:14.339Z"
  },
  "zetwerk": {
   "key": "zetwerk",
@@ -5739,7 +5727,7 @@
   "board": null,
   "careersUrl": "https://www.zetwerk.com/en-us/about-zetwerk/careers/",
   "india": true,
-  "checkedAt": "2026-12-09T06:59:24.550Z"
+  "checkedAt": "2026-12-16T09:58:17.215Z"
  },
  "zfunds": {
   "key": "zfunds",
@@ -5766,7 +5754,7 @@
   "board": null,
   "careersUrl": "https://zoencure.com/careers",
   "india": false,
-  "checkedAt": "2026-12-09T06:59:26.575Z"
+  "checkedAt": "2026-12-16T09:58:21.457Z"
  },
  "zoencuretherapeutics": {
   "key": "zoencuretherapeutics",
