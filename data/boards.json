@@ -195,6 +195,16 @@
   "checkedAt": "2026-09-13T10:18:59.488Z",
   "via": "site"
  },
+ "airecruitingstartup": {
+  "key": "airecruitingstartup",
+  "company": "AI Recruiting Startup",
+  "domain": null,
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-17T02:40:41.416Z",
+  "note": "no site found (36 candidates)"
+ },
  "aisocialintelligenceplatform": {
   "key": "aisocialintelligenceplatform",
   "company": "AI Social Intelligence Platform",
@@ -1196,6 +1206,15 @@
   "india": false,
   "checkedAt": "2026-12-11T11:44:28.256Z"
  },
+ "chargze": {
+  "key": "chargze",
+  "company": "Chargze",
+  "domain": "chargze.com",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:41.416Z"
+ },
  "chinikum": {
   "key": "chinikum",
   "company": "CHINI KUM",
@@ -1702,6 +1721,15 @@
   "checkedAt": "2026-12-11T11:48:08.342Z",
   "note": "no site found (36 candidates)"
  },
+ "deepseek": {
+  "key": "deepseek",
+  "company": "DeepSeek",
+  "domain": "deepseek.in",
+  "board": null,
+  "careersUrl": "https://deepseek.in/careers",
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:57.467Z"
+ },
  "definedge": {
   "key": "definedge",
   "company": "Definedge",
@@ -1985,15 +2013,6 @@
   "india": false,
   "checkedAt": "2026-12-11T11:46:22.223Z"
  },
- "ekatrajewels": {
-  "key": "ekatrajewels",
-  "company": "Ekatra Jewels",
-  "domain": "ekatrajewels.com",
-  "board": null,
-  "careersUrl": "https://india.entrepreneur.com/business-news/ekta-kapoor-joins-ekatra-jewels-in-strategic-investment-move",
-  "india": true,
-  "checkedAt": "2026-12-13T09:50:24.421Z"
- },
  "eloelo": {
   "key": "eloelo",
   "company": "EloElo",
@@ -2021,6 +2040,15 @@
   "india": true,
   "checkedAt": "2026-09-24T00:43:11.900Z",
   "via": "probe"
+ },
+ "embercookware": {
+  "key": "embercookware",
+  "company": "Ember Cookware",
+  "domain": "embercookware.com",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:51.845Z"
  },
  "emerald": {
   "key": "emerald",
@@ -2081,6 +2109,15 @@
   "careersUrl": null,
   "india": false,
   "checkedAt": "2026-12-11T11:42:07.415Z"
+ },
+ "ezstays": {
+  "key": "ezstays",
+  "company": "EzStays",
+  "domain": "ezstays.in",
+  "board": null,
+  "careersUrl": "https://ezstays.in/careers/",
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:51.172Z"
  },
  "factrika": {
   "key": "factrika",
@@ -2233,6 +2270,15 @@
   "careersUrl": "https://forusinvest.com/jobs",
   "india": false,
   "checkedAt": "2026-12-16T10:00:42.553Z"
+ },
+ "foundry": {
+  "key": "foundry",
+  "company": "Foundry",
+  "domain": "foundryco.com",
+  "board": null,
+  "careersUrl": "https://foundryco.com/careers",
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:59.537Z"
  },
  "freefly": {
   "key": "freefly",
@@ -4454,6 +4500,15 @@
   "india": false,
   "checkedAt": "2026-12-11T11:45:11.256Z"
  },
+ "rezolv": {
+  "key": "rezolv",
+  "company": "Rezolv",
+  "domain": "rezolv.co.in",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-17T02:41:00.392Z"
+ },
  "rigi": {
   "key": "rigi",
   "company": "Rigi",
@@ -4867,6 +4922,15 @@
   "checkedAt": "2026-12-16T10:01:26.464Z",
   "note": "no site found (36 candidates)"
  },
+ "spacerelays": {
+  "key": "spacerelays",
+  "company": "SpaceRelays",
+  "domain": "spacerelays.com",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:41.416Z"
+ },
  "spacex": {
   "key": "spacex",
   "company": "SpaceX",
@@ -5148,6 +5212,15 @@
   "india": true,
   "checkedAt": "2026-12-13T09:46:48.164Z"
  },
+ "tpg": {
+  "key": "tpg",
+  "company": "TPG",
+  "domain": "celebfanforum.com",
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-17T02:40:41.416Z"
+ },
  "trackk": {
   "key": "trackk",
   "company": "Trackk",
@@ -5258,6 +5331,16 @@
   "careersUrl": "https://two-point-o.com/jobs/",
   "india": false,
   "checkedAt": "2026-12-14T10:07:20.405Z"
+ },
+ "uk": {
+  "key": "uk",
+  "company": "UK",
+  "domain": null,
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-17T02:40:47.459Z",
+  "note": "no site found (5 candidates)"
  },
  "ultrahuman": {
   "key": "ultrahuman",
@@ -5524,6 +5607,15 @@
   "india": true,
   "checkedAt": "2026-10-28T01:33:06.230Z",
   "via": "site"
+ },
+ "vyomic": {
+  "key": "vyomic",
+  "company": "VyomIC",
+  "domain": "vyomic.space",
+  "board": null,
+  "careersUrl": "https://www.vyomic.space/careers",
+  "india": true,
+  "checkedAt": "2026-12-17T02:40:41.416Z"
  },
  "vytalyou": {
   "key": "vytalyou",
