@@ -243,15 +243,6 @@
   "india": false,
   "checkedAt": "2026-12-15T16:09:24.174Z"
  },
- "algofet": {
-  "key": "algofet",
-  "company": "AlgoFET",
-  "domain": "algofet.xyz",
-  "board": null,
-  "careersUrl": "https://algofet.xyz/careers/",
-  "india": false,
-  "checkedAt": "2026-12-16T10:04:19.612Z"
- },
  "algorithmicbiologics": {
   "key": "algorithmicbiologics",
   "company": "Algorithmic Biologics",
@@ -1024,15 +1015,6 @@
   "india": true,
   "checkedAt": "2026-11-01T01:21:34.022Z",
   "via": "probe"
- },
- "brunomilano": {
-  "key": "brunomilano",
-  "company": "Bruno Milano",
-  "domain": "brunomilano.com",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-16T10:04:00.052Z"
  },
  "bucketlistt": {
   "key": "bucketlistt",
@@ -2207,15 +2189,6 @@
   "india": true,
   "checkedAt": "2026-12-16T09:56:24.096Z"
  },
- "firstcoffee": {
-  "key": "firstcoffee",
-  "company": "First Coffee",
-  "domain": "firstcoffee.co.in",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-16T10:03:50.535Z"
- },
  "firstgames": {
   "key": "firstgames",
   "company": "First Games",
@@ -2436,7 +2409,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-12T11:56:38.882Z"
+  "checkedAt": "2026-12-20T01:18:16.916Z"
  },
  "genesis": {
   "key": "genesis",
@@ -2561,7 +2534,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-12T11:56:38.882Z"
+  "checkedAt": "2026-12-20T01:18:11.381Z"
  },
  "growxcdfinance": {
   "key": "growxcdfinance",
@@ -3232,7 +3205,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-12T11:56:38.882Z"
+  "checkedAt": "2026-12-20T01:18:11.381Z"
  },
  "kutlerri": {
   "key": "kutlerri",
@@ -4212,6 +4185,15 @@
   "india": false,
   "checkedAt": "2026-12-19T01:31:21.094Z"
  },
+ "physicswallah": {
+  "key": "physicswallah",
+  "company": "PhysicsWallah",
+  "domain": "physicswallah.in",
+  "board": null,
+  "careersUrl": "https://www.physicswallah.in/join",
+  "india": true,
+  "checkedAt": "2026-12-20T01:18:11.381Z"
+ },
  "physioplus": {
   "key": "physioplus",
   "company": "Physioplus",
@@ -4729,6 +4711,15 @@
   "checkedAt": "2026-11-22T02:29:59.577Z",
   "via": "site"
  },
+ "savitar": {
+  "key": "savitar",
+  "company": "Savitar",
+  "domain": "savitar.co.in",
+  "board": null,
+  "careersUrl": "https://savitar.co.in/careers.html",
+  "india": true,
+  "checkedAt": "2026-12-20T01:18:11.380Z"
+ },
  "scimplify": {
   "key": "scimplify",
   "company": "Scimplify",
@@ -5188,7 +5179,7 @@
   "board": null,
   "careersUrl": "https://tablespace.com/careers",
   "india": true,
-  "checkedAt": "2026-12-12T11:56:38.881Z"
+  "checkedAt": "2026-12-20T01:18:11.381Z"
  },
  "tailblazelongevity": {
   "key": "tailblazelongevity",
@@ -5368,15 +5359,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-19T01:32:40.199Z"
- },
- "tross": {
-  "key": "tross",
-  "company": "Tross",
-  "domain": "tross.in",
-  "board": null,
-  "careersUrl": null,
-  "india": true,
-  "checkedAt": "2026-12-16T10:04:15.548Z"
  },
  "trucksup": {
   "key": "trucksup",
