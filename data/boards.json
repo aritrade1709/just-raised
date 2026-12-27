@@ -857,15 +857,6 @@
   "india": true,
   "checkedAt": "2026-12-24T02:54:23.432Z"
  },
- "biryanibees": {
-  "key": "biryanibees",
-  "company": "Biryani Bees",
-  "domain": "biryanibees.com",
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-26T02:37:20.928Z"
- },
  "blacksmith": {
   "key": "blacksmith",
   "company": "Blacksmith",
@@ -1230,16 +1221,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-24T02:52:35.747Z"
- },
- "chinikum": {
-  "key": "chinikum",
-  "company": "CHINI KUM",
-  "domain": null,
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-24T03:01:46.887Z",
-  "note": "no site found (36 candidates)"
  },
  "chk": {
   "key": "chk",
@@ -2449,7 +2430,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-20T01:18:16.916Z"
+  "checkedAt": "2026-12-27T01:46:55.650Z"
  },
  "genesis": {
   "key": "genesis",
@@ -2574,7 +2555,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-20T01:18:11.381Z"
+  "checkedAt": "2026-12-27T01:46:53.629Z"
  },
  "growxcdfinance": {
   "key": "growxcdfinance",
@@ -2698,15 +2679,6 @@
   "careersUrl": null,
   "india": true,
   "checkedAt": "2026-12-26T02:32:16.276Z"
- },
- "heromotocorp": {
-  "key": "heromotocorp",
-  "company": "Hero MotoCorp",
-  "domain": "heromotocorp.com",
-  "board": null,
-  "careersUrl": "https://jobs.heromotocorp.com/viewalljobs",
-  "india": true,
-  "checkedAt": "2026-12-24T03:01:36.161Z"
  },
  "herspace": {
   "key": "herspace",
@@ -3273,7 +3245,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-20T01:18:11.381Z"
+  "checkedAt": "2026-12-27T01:46:52.459Z"
  },
  "kutlerri": {
   "key": "kutlerri",
@@ -4039,15 +4011,6 @@
   "india": false,
   "checkedAt": "2026-12-26T02:32:59.214Z"
  },
- "olaelectric": {
-  "key": "olaelectric",
-  "company": "Ola Electric",
-  "domain": "olaelectric.com",
-  "board": null,
-  "careersUrl": "https://www.olaelectric.com/careers",
-  "india": true,
-  "checkedAt": "2026-12-26T02:37:17.150Z"
- },
  "olyv": {
   "key": "olyv",
   "company": "Olyv",
@@ -4189,6 +4152,16 @@
   "india": true,
   "checkedAt": "2026-12-21T01:29:43.243Z"
  },
+ "panipuristartup": {
+  "key": "panipuristartup",
+  "company": "Pani Puri Startup",
+  "domain": null,
+  "board": null,
+  "careersUrl": null,
+  "india": null,
+  "checkedAt": "2026-12-27T01:46:50.282Z",
+  "note": "no site found (36 candidates)"
+ },
  "parallelloop": {
   "key": "parallelloop",
   "company": "Parallel Loop",
@@ -4269,7 +4242,7 @@
   "board": null,
   "careersUrl": "https://www.physicswallah.in/join",
   "india": true,
-  "checkedAt": "2026-12-20T01:18:11.381Z"
+  "checkedAt": "2026-12-27T01:46:50.282Z"
  },
  "physioplus": {
   "key": "physioplus",
@@ -4796,7 +4769,7 @@
   "board": null,
   "careersUrl": "https://savitar.co.in/careers.html",
   "india": true,
-  "checkedAt": "2026-12-20T01:18:11.380Z"
+  "checkedAt": "2026-12-27T01:46:50.282Z"
  },
  "savitarenterprises": {
   "key": "savitarenterprises",
@@ -5248,7 +5221,7 @@
   "board": null,
   "careersUrl": "https://tablespace.com/careers",
   "india": true,
-  "checkedAt": "2026-12-20T01:18:11.381Z"
+  "checkedAt": "2026-12-27T01:46:50.282Z"
  },
  "tailblazelongevity": {
   "key": "tailblazelongevity",
@@ -5382,6 +5355,15 @@
   "careersUrl": "https://tradl.ai/careers",
   "india": true,
   "checkedAt": "2026-12-24T02:54:26.684Z"
+ },
+ "tradomate": {
+  "key": "tradomate",
+  "company": "Tradomate",
+  "domain": "tradomate.one",
+  "board": null,
+  "careersUrl": "https://tradomate.one/careers",
+  "india": true,
+  "checkedAt": "2026-12-27T01:46:50.282Z"
  },
  "transbnk": {
   "key": "transbnk",
