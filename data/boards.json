@@ -207,7 +207,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:48.738Z",
+  "checkedAt": "2026-12-29T04:20:38.965Z",
   "note": "no site found (36 candidates)"
  },
  "akamai": {
@@ -516,7 +516,7 @@
   "board": null,
   "careersUrl": "https://www.astrobase.in/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:31.583Z"
+  "checkedAt": "2026-12-29T04:20:21.266Z"
  },
  "astrobasedevelopingspacexstylereusablerocket": {
   "key": "astrobasedevelopingspacexstylereusablerocket",
@@ -712,11 +712,11 @@
  "barm": {
   "key": "barm",
   "company": "B-Arm",
-  "domain": "barm.in",
+  "domain": "b-arm.com",
   "board": null,
-  "careersUrl": "https://barm.in/careers",
+  "careersUrl": "https://b-arm.com/pages/career",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:53.438Z"
+  "checkedAt": "2026-12-29T04:20:43.215Z"
  },
  "basil": {
   "key": "basil",
@@ -818,7 +818,7 @@
   "board": null,
   "careersUrl": "https://bharatsemi.ai/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:33.638Z"
+  "checkedAt": "2026-12-29T04:20:24.509Z"
  },
  "bhel": {
   "key": "bhel",
@@ -1183,7 +1183,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-22T03:27:40.089Z"
+  "checkedAt": "2026-12-29T04:20:29.904Z"
  },
  "cent": {
   "key": "cent",
@@ -1229,7 +1229,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:20.213Z",
+  "checkedAt": "2026-12-29T04:20:10.649Z",
   "note": "no site found (36 candidates)"
  },
  "chosen": {
@@ -1419,7 +1419,7 @@
   "board": null,
   "careersUrl": "https://constl.com/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:21.731Z"
+  "checkedAt": "2026-12-29T04:20:12.516Z"
  },
  "copperpilot": {
   "key": "copperpilot",
@@ -1772,7 +1772,7 @@
   "board": null,
   "careersUrl": "https://www.dhruvaspace.com/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:36.432Z"
+  "checkedAt": "2026-12-29T04:20:27.774Z"
  },
  "dialflo": {
   "key": "dialflo",
@@ -1940,15 +1940,6 @@
   "india": false,
   "checkedAt": "2026-12-24T02:52:20.425Z"
  },
- "e2enetworks": {
-  "key": "e2enetworks",
-  "company": "E2E Networks",
-  "domain": "e2enetworks.com",
-  "board": null,
-  "careersUrl": "https://www.e2enetworks.com/careers",
-  "india": true,
-  "checkedAt": "2026-12-26T02:37:17.130Z"
- },
  "earthenenergy": {
   "key": "earthenenergy",
   "company": "EarthEn Energy",
@@ -2048,7 +2039,7 @@
   "board": null,
   "careersUrl": "https://epicurerobotics.com/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:10.758Z"
+  "checkedAt": "2026-12-29T04:20:06.491Z"
  },
  "eu": {
   "key": "eu",
@@ -2301,7 +2292,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-22T03:27:25.056Z"
+  "checkedAt": "2026-12-29T04:20:18.212Z"
  },
  "freshleaf": {
   "key": "freshleaf",
@@ -2471,7 +2462,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:28:00.871Z",
+  "checkedAt": "2026-12-29T04:21:08.387Z",
   "note": "no site found (36 candidates)"
  },
  "gramiyaa": {
@@ -2714,7 +2705,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:07.936Z",
+  "checkedAt": "2026-12-29T04:20:00.438Z",
   "note": "no site found (36 candidates)"
  },
  "howakashramdas": {
@@ -2874,7 +2865,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-22T03:26:57.525Z"
+  "checkedAt": "2026-12-29T04:19:53.886Z"
  },
  "indianwalker": {
   "key": "indianwalker",
@@ -2961,7 +2952,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:28.134Z",
+  "checkedAt": "2026-12-29T04:20:18.874Z",
   "note": "no site found (36 candidates)"
  },
  "ionage": {
@@ -3090,7 +3081,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:31.766Z"
+  "checkedAt": "2026-12-29T04:20:21.642Z"
  },
  "karta": {
   "key": "karta",
@@ -3131,7 +3122,7 @@
   "board": null,
   "careersUrl": "https://kharesiyabrands.com/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:26:57.525Z"
+  "checkedAt": "2026-12-29T04:20:00.772Z"
  },
  "khyaal": {
   "key": "khyaal",
@@ -3187,19 +3178,14 @@
   "india": true,
   "checkedAt": "2026-12-28T02:18:42.790Z"
  },
- "kiwi": {
-  "key": "kiwi",
-  "company": "Kiwi",
-  "domain": "kiwi.com",
-  "board": {
-   "provider": "ashby",
-   "slug": "kiwi",
-   "url": "https://jobs.ashbyhq.com/kiwi"
-  },
-  "careersUrl": "https://jobs.kiwi.com/?utm_campaign=website&utm_medium=website&utm_source=kiwicom",
+ "kleenest": {
+  "key": "kleenest",
+  "company": "KleeNest",
+  "domain": "kleenest.in",
+  "board": null,
+  "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-09-13T14:46:34.819Z",
-  "via": "probe"
+  "checkedAt": "2026-12-29T04:19:53.886Z"
  },
  "knocksense": {
   "key": "knocksense",
@@ -3387,7 +3373,7 @@
   "board": null,
   "careersUrl": "https://lymphlabs.ai/careers",
   "india": false,
-  "checkedAt": "2026-12-22T03:26:57.525Z"
+  "checkedAt": "2026-12-29T04:19:57.180Z"
  },
  "m": {
   "key": "m",
@@ -3739,7 +3725,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:22.901Z",
+  "checkedAt": "2026-12-29T04:20:16.677Z",
   "note": "no site found (36 candidates)"
  },
  "nammayatri": {
@@ -3895,7 +3881,7 @@
   "board": null,
   "careersUrl": "https://www.nootie.in/collections/dog-joint-and-mobility",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:09.909Z"
+  "checkedAt": "2026-12-29T04:20:02.776Z"
  },
  "novaspectral": {
   "key": "novaspectral",
@@ -4373,7 +4359,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:20.007Z",
+  "checkedAt": "2026-12-29T04:20:08.586Z",
   "note": "no site found (36 candidates)"
  },
  "prozo": {
@@ -4593,7 +4579,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:28:01.963Z"
+  "checkedAt": "2026-12-29T04:21:08.397Z"
  },
  "replyall": {
   "key": "replyall",
@@ -4755,7 +4741,7 @@
   "board": null,
   "careersUrl": null,
   "india": false,
-  "checkedAt": "2026-12-22T03:27:17.913Z"
+  "checkedAt": "2026-12-29T04:20:08.378Z"
  },
  "scimplify": {
   "key": "scimplify",
@@ -4857,7 +4843,7 @@
   "board": null,
   "careersUrl": "https://shyammetalics.co/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:52.827Z"
+  "checkedAt": "2026-12-29T04:20:42.427Z"
  },
  "sima": {
   "key": "sima",
@@ -4906,7 +4892,7 @@
   "board": null,
   "careersUrl": "https://www.skillmatics.in/pages/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:15.977Z"
+  "checkedAt": "2026-12-29T04:20:07.086Z"
  },
  "slayd": {
   "key": "slayd",
@@ -5170,7 +5156,7 @@
   "board": null,
   "careersUrl": null,
   "india": null,
-  "checkedAt": "2026-12-22T03:27:48.866Z",
+  "checkedAt": "2026-12-29T04:20:39.749Z",
   "note": "no site found (36 candidates)"
  },
  "sweetchange": {
@@ -5322,7 +5308,7 @@
   "board": null,
   "careersUrl": "https://trackk.in/careers",
   "india": true,
-  "checkedAt": "2026-12-22T03:27:30.306Z"
+  "checkedAt": "2026-12-29T04:20:20.676Z"
  },
  "tradl": {
   "key": "tradl",
@@ -5424,7 +5410,7 @@
   "board": null,
   "careersUrl": "https://two-point-o.com/jobs/",
   "india": false,
-  "checkedAt": "2026-12-22T03:27:44.944Z"
+  "checkedAt": "2026-12-29T04:20:34.656Z"
  },
  "uk": {
   "key": "uk",
@@ -5545,6 +5531,15 @@
   "careersUrl": "https://unveilrai.com/careers",
   "india": false,
   "checkedAt": "2026-12-28T02:19:15.294Z"
+ },
+ "uppercase": {
+  "key": "uppercase",
+  "company": "Uppercase",
+  "domain": "uppercase.co.in",
+  "board": null,
+  "careersUrl": null,
+  "india": true,
+  "checkedAt": "2026-12-29T04:19:53.886Z"
  },
  "urbancompany": {
   "key": "urbancompany",
@@ -5808,15 +5803,6 @@
   "india": true,
   "checkedAt": "2026-12-26T02:34:05.392Z"
  },
- "yoga": {
-  "key": "yoga",
-  "company": "YOGa",
-  "domain": "yoga.in",
-  "board": null,
-  "careersUrl": null,
-  "india": null,
-  "checkedAt": "2026-12-22T03:28:04.770Z"
- },
  "yogacleanair": {
   "key": "yogacleanair",
   "company": "Yoga Clean Air",
@@ -5834,7 +5820,7 @@
   "board": null,
   "careersUrl": null,
   "india": true,
-  "checkedAt": "2026-12-22T03:26:57.525Z"
+  "checkedAt": "2026-12-29T04:19:53.886Z"
  },
  "yumaenergy": {
   "key": "yumaenergy",
@@ -5948,7 +5934,7 @@
   "board": null,
   "careersUrl": "https://www.zoomedo.com/join",
   "india": true,
-  "checkedAt": "2026-12-22T03:26:57.525Z"
+  "checkedAt": "2026-12-29T04:19:53.886Z"
  },
  "zorit": {
   "key": "zorit",
